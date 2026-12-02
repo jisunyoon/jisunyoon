@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EEF0FF"/>
+      <stop offset="55%" stop-color="#F6EEFF"/>
+      <stop offset="100%" stop-color="#FFEFF5"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#E06CB4"/>
+    </linearGradient>
+    <clipPath id="card"><rect x="4" y="4" width="892" height="252" rx="28"/></clipPath>
+    <style>
+      .twinkle { animation: twinkle 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .t2 { animation-delay: .6s; } .t3 { animation-delay: 1.2s; } .t4 { animation-delay: 1.8s; }
+      @keyframes twinkle { 0%,100% { opacity: .25; transform: scale(.7); } 50% { opacity: 1; transform: scale(1.1); } }
+      .float { animation: float 3.2s ease-in-out infinite; }
+      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+      .rise { animation: rise 3s ease-out infinite; opacity: 0; }
+      .r2 { animation-delay: 1s; } .r3 { animation-delay: 2s; }
+      @keyframes rise { 0% { opacity: 0; transform: translateY(10px); } 25% { opacity: 1; } 100% { opacity: 0; transform: translateY(-40px); } }
+      .wag { animation: wag .5s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 0% 100%; }
+      @keyframes wag { from { transform: rotate(-12deg); } to { transform: rotate(14deg); } }
+      .earL { animation: earL 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: 80% 10%; }
+      .earR { animation: earR 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: 20% 10%; }
+      @keyframes earL { 0%,100% { transform: rotate(0); } 50% { transform: rotate(8deg); } }
+      @keyframes earR { 0%,100% { transform: rotate(0); } 50% { transform: rotate(-8deg); } }
+      .wave { animation: wave 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: 20% 90%; }
+      @keyframes wave { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-22deg); } }
+      .blink { animation: blink 4s infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes blink { 0%,92%,100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+      .cursor { animation: cur 1s steps(1) infinite; }
+      @keyframes cur { 50% { opacity: 0; } }
+      text { font-family: 'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="892" height="252" rx="28" fill="#F7F5FF"/>
+
+  
+  <!-- text -->
+  <text x="90" y="98" font-size="20" font-weight="600" fill="#9B97C9">Hello, world! ♡</text>
+  <text x="88" y="152" font-size="52" font-weight="800" fill="#5B57D9">I'm Jisun</text>
+  <text x="91" y="192" font-size="20" font-weight="500" fill="#7A7699">Web Frontend Developer<tspan class="cursor" fill="#A78BFA"> |</tspan></text>
+
+  <!-- character: puppy with floating hearts -->
+  <g transform="translate(680 36) scale(.85)">
+    <g class="rise"><path transform="translate(150 60) scale(.9)" d="M0 -4 C-3 -10 -12 -9 -12 -2 C-12 5 -4 9 0 13 C4 9 12 5 12 -2 C12 -9 3 -10 0 -4Z" fill="#F472B6"/></g>
+    <g class="float">
+      <ellipse cx="95" cy="198" rx="62" ry="8" fill="#E8D9F2" opacity=".8"/>
+      <!-- body -->
+      <ellipse cx="95" cy="168" rx="46" ry="30" fill="#FFF6EA" stroke="#E7CBA9" stroke-width="2.5"/>
+      <!-- paws -->
+      <ellipse cx="72" cy="192" rx="12" ry="7" fill="#FFF6EA" stroke="#E7CBA9" stroke-width="2.5"/>
+      <ellipse cx="118" cy="192" rx="12" ry="7" fill="#FFF6EA" stroke="#E7CBA9" stroke-width="2.5"/>
+      <!-- tail -->
+      <path class="wag" d="M138 160 q18 -6 16 -22" fill="none" stroke="#E7CBA9" stroke-width="7" stroke-linecap="round"/>
+      <!-- head -->
+      <ellipse cx="95" cy="112" rx="50" ry="44" fill="#FFF6EA" stroke="#E7CBA9" stroke-width="2.5"/>
+      <!-- ears -->
+      <g class="earL"><path d="M52 84 C30 82 26 120 40 134 C50 142 60 124 60 100 Z" fill="#C99A6E"/></g>
+      <g class="earR"><path d="M138 84 C160 82 164 120 150 134 C140 142 130 124 130 100 Z" fill="#C99A6E"/></g>
+      <!-- patch -->
+      <ellipse cx="116" cy="102" rx="14" ry="12" fill="#F1DCC2"/>
+      <!-- eyes -->
+      <ellipse class="blink" cx="76" cy="108" rx="5.5" ry="7" fill="#3F3A5E"/>
+      <ellipse class="blink" cx="114" cy="108" rx="5.5" ry="7" fill="#3F3A5E"/>
+      <circle cx="78" cy="105" r="1.8" fill="#fff"/>
+      <circle cx="116" cy="105" r="1.8" fill="#fff"/>
+      <!-- nose & mouth -->
+      <ellipse cx="95" cy="122" rx="6" ry="4.5" fill="#3F3A5E"/>
+      <path d="M95 126 v4 M95 130 q-5 5 -10 1 M95 130 q5 5 10 1" fill="none" stroke="#3F3A5E" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- tongue -->
+      <path d="M91 134 q4 9 8 0 Z" fill="#F472B6"/>
+      <!-- cheeks -->
+      <ellipse cx="62" cy="124" rx="8" ry="5" fill="#FBCFE8"/>
+      <ellipse cx="128" cy="124" rx="8" ry="5" fill="#FBCFE8"/>
+      <!-- collar with heart tag -->
+      <path d="M62 150 q33 14 66 0" fill="none" stroke="#A78BFA" stroke-width="6" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
